@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gotchseo/rankability",
   "title": "Rankability",
-  "description": "AI search visibility and SEO: mentions, citations, research, content, audits and reports.",
+  "description": "AI visibility software for agencies: mentions, citations, research, content, audits and reports.",
   "version": "1.0.2",
   "websiteUrl": "https://www.rankability.com/mcp-for-seo/",
   "repository": {

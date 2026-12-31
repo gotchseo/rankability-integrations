@@ -1,6 +1,6 @@
 # Rankability integrations
 
-> Hosted MCP and Agent API integration guidance for Rankability SEO and AI visibility workflows.
+> Rankability is AI visibility software for agencies. Guidance for its hosted MCP connection and Agent API.
 
 ## Documentation
 
