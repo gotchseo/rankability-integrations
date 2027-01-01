@@ -18,11 +18,11 @@ Updated November 5, 2026. Metadata version 1.0.1 and package validation are comp
 - Logo: `assets/icon.png`
 - Suggested category: Data & Analytics, if offered; otherwise select the closest marketing/SEO category.
 - Keywords: SEO, AI visibility, AEO, GEO, keyword research, content, Rankability.
-- Short description: SEO research, AI visibility, content, and audits through your Rankability workspace.
+- Short description: Rankability is AI visibility software for agencies.
 
 Long description:
 
-Connect Cursor to your Rankability workspace to review saved rankings, AI mentions and citations, content projects, and page or site audits. Research keywords and prioritize improvements using evidence for your business or clients. Built for business owners, in-house marketing teams, consultants and agencies. The plugin includes the rankability-seo skill and Rankability's hosted MCP connection. OAuth sign-in and a Rankability account with the necessary API access are required. Access is scoped to the connected organization. Research, scans, content generation, and other changes use the account's allowances and require appropriate authorization. A directory installation does not grant additional Rankability permissions.
+Rankability is AI visibility software for agencies. Connect Cursor to your Rankability workspace to review saved rankings, AI mentions and citations, content projects, and page or site audits. Research keywords and prioritize improvements using evidence for each client. The plugin includes the rankability-seo skill and Rankability's hosted MCP connection. OAuth sign-in and a Rankability account with the necessary API access are required. Access is scoped to the connected organization. Research, scans, content generation, and other changes use the account's allowances and require appropriate authorization. A directory installation does not grant additional Rankability permissions.
 
 ## Package and validation
 
